@@ -1,13 +1,13 @@
-## Welcome!
+## **Welcome!**
 
 This is the KavitaBot support thread!
 
 KavitaBot is a Docker app I wrote that lets Discord users generate their own Kavita invite links. The bot will DM the user the link in Discord along with Kavita emailing it to them. All messages are ephemeral, can be dismissed, and can only be seen by the user that used the command.
 
-### Installation:
+### **Installation:**
 This container only requires 5 environment variables and internet access.
 
-### Environment Variables:
+### **Environment Variables:**
 KAVITA_OPDS_URL – The full OPDS URL from an account in your Kavita with appropriate privileges.
 
 DISCORD_BOT_TKN – The token of your discord bot.
